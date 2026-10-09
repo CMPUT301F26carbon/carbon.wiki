@@ -15,6 +15,6 @@
 
 ## Action Items
 * Product Backlog (story points, risk levels, halfway checkpoint stories): Tausif & Vaibhav
-* UI mockups and storyboard sequences: Suvir
+* UI mockups and Storyboard sequences: Suvir
 * CRC cards: Aditya & Ansh
-* GitHub wiki setup (Home page, deliverable pages) and Kanban board: Rayner
+* GitHub wiki setup (Home page, deliverable pages): Rayner
