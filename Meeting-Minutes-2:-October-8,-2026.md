@@ -1,5 +1,3 @@
-# Meeting Minutes 2 - October 8, 2026
-
 ## Attendance
 - [x] Ansh
 - [x] Suvir
